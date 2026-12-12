@@ -1,0 +1,14 @@
+Package: pdf-app
+Priority: optional
+Section: web
+Maintainer: Ghost <jisopon684@knyda.com>
+Architecture: all
+Version: 1.0.0
+Filename: https://github.com/Debnath225/apt-repo/releases/download/v1.0.0/pdf-app_1.0.0_all.deb
+Size: 187532700
+MD5sum: 080f1950512267e32f785b1508f3e980
+SHA1: 10a56cf2ffa030564b0f93f84cc700e06567cab5
+SHA256: 6e6c424bf507ac1cb83c067299576943d53f16c3e3a32cf022540047a1f07b76
+SHA512: a9d66cb49fdb32e7fb8e4657b55114085a9bf2f8fa26650b5cf4a1a3e4a2b128f9cbeaf8a56a1ece8fb201076e376e60c375770705d743d941a89f2e7e0c1327
+Description: PDF App static bundle
+
